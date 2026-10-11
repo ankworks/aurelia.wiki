@@ -46,8 +46,8 @@
 
 Chromium integration and build validation are ongoing.
 
-[View Development Updates](https://github.com/ankworks/aurelia/tree/main/docs/updates)
+[View Development Updates](https://github.com/ankworks/aurelia/tree/main/docs/update)
 
 ---
 
-<sub>Made by **AnkWorks**</sub>
+<sub>Made by **[AnkWorks](https://works.ankb.qzz.io/)**</sub>
